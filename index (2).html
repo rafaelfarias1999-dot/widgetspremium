@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitrine de Códigos Secretos | Acesso Vitalício</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        zinc: {
+                            950: '#09090b',
+                            900: '#18181b',
+                            800: '#27272a',
+                        },
+                        lime: {
+                            300: '#bef264',
+                            400: '#a3e635',
+                            500: '#84cc16',
+                        }
+                    },
+                    animation: {
+                        'pulse-glow': 'pulse-glow 2.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        'pulse-glow': {
+                            '0%, 100%': { boxShadow: '0 0 30px rgba(163,230,53,0.3)', transform: 'scale(1)' },
+                            '50%': { boxShadow: '0 0 50px rgba(163,230,53,0.5)', transform: 'scale(1.02)' },
+                        },
+                        'float': {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-zinc-950 text-white font-sans antialiased selection:bg-lime-400 selection:text-zinc-950 overflow-x-hidden">
+
+    <!-- 1. SECTION: HERO (Vitrine de Impacto) -->
+    <section class="flex flex-col items-center justify-center text-center py-16 md:py-24 px-4 md:px-6 min-h-[90vh] relative overflow-hidden">
+        
+        <!-- Background Ambient Glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] md:w-[800px] md:h-[800px] bg-lime-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <!-- Tag -->
+        <div class="border border-lime-400/30 text-lime-400 bg-lime-400/10 rounded-full px-5 py-1.5 text-sm font-semibold mb-8 backdrop-blur-md z-10 animate-float shadow-[0_0_20px_rgba(163,230,53,0.15)]">
+            ⚡ Estrutura de Elite liberada para <span class="geo-cidade text-white">sua região</span> - <span class="geo-estado text-white">seu estado</span>!
+        </div>
+        
+        <!-- Headline -->
+        <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold text-white tracking-tight max-w-5xl z-10 leading-[1.1]">
+            A Maior Biblioteca de Códigos Secretos para <span class="text-lime-400 bg-clip-text text-transparent bg-gradient-to-r from-lime-300 to-lime-500">Escalar suas Vendas.</span>
+        </h1>
+        
+        <!-- Subtítulo -->
+        <p class="text-lg md:text-xl text-zinc-400 mt-8 max-w-3xl mx-auto z-10 leading-relaxed">
+            Explore a nossa vitrine de componentes HTML/JS puros. Zero mensalidade. Editável no Bloco de Notas. Sem limites de visualizações.
+        </p>
+        
+        <!-- CTA Principal -->
+        <a href="#" 
+           class="mt-12 bg-lime-400 hover:bg-lime-300 text-zinc-950 font-black text-lg md:text-xl px-8 py-5 md:px-10 md:py-6 rounded-2xl transition-all duration-300 animate-pulse-glow z-10 inline-flex justify-center w-full md:w-auto items-center gap-3">
+            COMPRAR PACK COMPLETO
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+            </svg>
+        </a>
+
+        <!-- Selo de Garantia Header -->
+        <div class="mt-8 relative z-10 max-w-sm mx-auto flex items-center justify-center gap-3 bg-zinc-900/50 backdrop-blur-md border border-lime-400/20 py-2.5 px-4 rounded-full shadow-lg">
+            <svg class="w-5 h-5 text-lime-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+            <span class="text-zinc-300 text-sm font-medium">Risco Zero: <strong class="text-white">Garantia de 7 Dias</strong></span>
+        </div>
+    </section>
+
+    <!-- 2. SECTION: A VITRINE DE WIDGETS (O Catálogo Completo) -->
+    <section class="py-16 md:py-24 px-4 md:px-6 bg-zinc-950 relative border-t border-zinc-900">
+        <!-- Background Grid Pattern -->
+        <div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:64px_64px] pointer-events-none opacity-50"></div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto">
+            <h2 class="text-3xl md:text-5xl text-white font-bold text-center mb-16 tracking-tight">O Que Tem Dentro do Cofre</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+                
+                <!-- Helper macro to generate cards quickly to avoid repetition -->
+                <!-- Card 1 -->
+                <div class="bg-zinc-900/60 backdrop-blur-md border border-zinc-800/80 hover:border-lime-400/50 hover:bg-zinc-900/90 transition-all duration-300 p-6 rounded-2xl group flex flex-col items-start relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-lime-400/5 rounded-full blur-3xl group-hover:bg-lime-400/10 transition-colors"></div>
+                    <div class="w-12 h-12 bg-zinc-950/80 rounded-xl border border-zinc-800 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:border-lime-400/30 transition-all z-10 shadow-lg">
+                        <svg class="w-6 h-6 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg z-10 leading-snug">Ícones de Redes Sociais</h3>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-zinc-900/60 backdrop-blur-md border border-zinc-800/80 hover:border-lime-400/50 hover:bg-zinc-900/90 transition-all duration-300 p-6 rounded-2xl group flex flex-col items-start relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-lime-400/5 rounded-full blur-3xl group-hover:bg-lime-400/10 transition-colors"></div>
+                    <div class="w-12 h-12 bg-zinc-950/80 rounded-xl border border-zinc-800 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:border-lime-400/30 transition-all z-10 shadow-lg">
+                        <svg class="w-6 h-6 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg z-10 leading-snug">Botões de Partilha Social</h3>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="bg-zinc-900/60 backdrop-blur-md border border-zinc-800/80 hover:border-lime-400/50 hover:bg-zinc-900/90 transition-all duration-300 p-6 rounded-2xl group flex flex-col items-start relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-lime-400/5 rounded-full blur-3xl group-hover:bg-lime-400/10 transition-colors"></div>
+                    <div class="w-12 h-12 bg-zinc-950/80 rounded-xl border border-zinc-800 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:border-lime-400/30 transition-all z-10 shadow-lg">
+                        <svg class="w-6 h-6 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg z-10 leading-snug">Barra de Anúncios</h3>
+                </div>
+
+                <!-- Card 13 -->
+                <div class="bg-zinc-900/60 backdrop-blur-md border border-zinc-800/80 hover:border-lime-400/50 hover:bg-zinc-900/90 transition-all duration-300 p-6 rounded-2xl group flex flex-col items-start relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-lime-400/5 rounded-full blur-3xl group-hover:bg-lime-400/10 transition-colors"></div>
+                    <div class="w-12 h-12 bg-zinc-950/80 rounded-xl border border-zinc-800 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:border-lime-400/30 transition-all z-10 shadow-lg">
+                        <svg class="w-6 h-6 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line><rect x="8" y="14" width="2" height="2"></rect></svg>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg z-10 leading-snug">Calendário de Eventos</h3>
+                </div>
+
+                <!-- Card 16 -->
+                <div class="bg-zinc-900/60 backdrop-blur-md border border-zinc-800/80 hover:border-lime-400/50 hover:bg-zinc-900/90 transition-all duration-300 p-6 rounded-2xl group flex flex-col items-start relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-lime-400/5 rounded-full blur-3xl group-hover:bg-lime-400/10 transition-colors"></div>
+                    <div class="w-12 h-12 bg-zinc-950/80 rounded-xl border border-zinc-800 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:border-lime-400/30 transition-all z-10 shadow-lg">
+                        <svg class="w-6 h-6 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="12" x2="2" y2="12"></line><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path></svg>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg z-10 leading-snug">Progresso de Estoque/Vagas</h3>
+                </div>
+
+                <!-- Card 17 -->
+                <div class="bg-zinc-900/60 backdrop-blur-md border border-zinc-800/80 hover:border-lime-400/50 hover:bg-zinc-900/90 transition-all duration-300 p-6 rounded-2xl group flex flex-col items-start relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-lime-400/5 rounded-full blur-3xl group-hover:bg-lime-400/10 transition-colors"></div>
+                    <div class="w-12 h-12 bg-zinc-950/80 rounded-xl border border-zinc-800 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:border-lime-400/30 transition-all z-10 shadow-lg">
+                        <svg class="w-6 h-6 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg z-10 leading-snug">Pessoas Visualizando Agora</h3>
+                </div>
+
+                <!-- Card 19 -->
+                <div class="bg-zinc-900/60 backdrop-blur-md border border-zinc-800/80 hover:border-lime-400/50 hover:bg-zinc-900/90 transition-all duration-300 p-6 rounded-2xl group flex flex-col items-start relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-lime-400/5 rounded-full blur-3xl group-hover:bg-lime-400/10 transition-colors"></div>
+                    <div class="w-12 h-12 bg-zinc-950/80 rounded-xl border border-zinc-800 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:border-lime-400/30 transition-all z-10 shadow-lg">
+                        <svg class="w-6 h-6 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path></svg>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg z-10 leading-snug">Escudo Anti-Espionagem</h3>
+                </div>
+
+                <!-- Card 20 -->
+                <div class="bg-zinc-900/60 backdrop-blur-md border border-zinc-800/80 hover:border-lime-400/50 hover:bg-zinc-900/90 transition-all duration-300 p-6 rounded-2xl group flex flex-col items-start relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-lime-400/5 rounded-full blur-3xl group-hover:bg-lime-400/10 transition-colors"></div>
+                    <div class="w-12 h-12 bg-zinc-950/80 rounded-xl border border-zinc-800 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:border-lime-400/30 transition-all z-10 shadow-lg">
+                        <svg class="w-6 h-6 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    </div>
+                    <h3 class="text-white font-semibold text-lg z-10 leading-snug">Geo-Personalização (Camaleão)</h3>
+                </div>
+
+            </div>
+            
+            <p class="mt-16 text-center text-zinc-400 text-lg md:text-xl font-medium max-w-2xl mx-auto border border-zinc-800/50 bg-zinc-900/30 p-6 rounded-2xl backdrop-blur-sm">
+                E muito mais... o pacote totaliza <strong class="text-lime-400">25 widgets premium</strong> de alta conversão!
+            </p>
+        </div>
+    </section>
+
+    <!-- 3. SECTION: SHOWCASE DE DESTAQUE (Demonstração Visual) -->
+    <section class="py-16 md:py-24 px-4 md:px-6 bg-zinc-950 relative border-t border-zinc-900/50">
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-16 text-center tracking-tight">Qualidade de Agência</h2>
+        
+        <div class="max-w-5xl mx-auto bg-zinc-900/80 backdrop-blur-xl border border-zinc-800 rounded-[2rem] p-6 md:p-12 flex flex-col md:flex-row items-center gap-12 hover:border-zinc-700/80 transition-colors shadow-2xl">
+            <!-- Left Info -->
+            <div class="flex-1 space-y-8">
+                <!-- Info Item 1 -->
+                <div class="flex items-start gap-5">
+                    <div class="p-3 bg-lime-400/10 rounded-xl text-lime-400 border border-lime-400/20 shadow-inner">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-white">Arquitetura Single-File</h3>
+                        <p class="text-zinc-400 mt-2 leading-relaxed">Copie e cole um único arquivo HTML. Zero complicações, zero processos de build complicados. Instalação e carregamento instantâneos.</p>
+                    </div>
+                </div>
+
+                <!-- Info Item 2 -->
+                <div class="flex items-start gap-5">
+                    <div class="p-3 bg-lime-400/10 rounded-xl text-lime-400 border border-lime-400/20 shadow-inner">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-white">Sem APIs Pagas</h3>
+                        <p class="text-zinc-400 mt-2 leading-relaxed">Desenvolvido em Javascript Puro Vanilla. Não dependa de servidores externos nem plugins pesados que travam o seu WordPress.</p>
+                    </div>
+                </div>
+                
+                <!-- Info Item 3 -->
+                <div class="flex items-start gap-5">
+                    <div class="p-3 bg-lime-400/10 rounded-xl text-lime-400 border border-lime-400/20 shadow-inner">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polyline></svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-white">Ultra Leve</h3>
+                        <p class="text-zinc-400 mt-2 leading-relaxed">Otimizado na unha para carregar em milissegundos. Respeitamos a performance e o score de SEO da sua Landing Page.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Mockup -->
+            <div class="flex-1 w-full">
+                <div class="bg-[#0d0d12] rounded-2xl border border-zinc-800/80 overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
+                    <!-- Window Header -->
+                    <div class="flex items-center px-4 py-3 border-b border-zinc-800/50 bg-[#16161e]">
+                        <div class="flex gap-2">
+                            <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500/80"></div>
+                        </div>
+                        <div class="mx-auto text-xs text-zinc-500 font-mono font-medium tracking-wide">config.js</div>
+                    </div>
+                    <!-- Code Block -->
+                    <pre class="p-6 text-sm font-mono overflow-x-auto text-zinc-300 leading-loose">
+<span class="text-[#c678dd]">const</span> <span class="text-[#61afef]">CONFIG</span> <span class="text-zinc-400">=</span> {
+  <span class="text-[#98c379]">theme</span>: <span class="text-[#e5c07b]">'dark-premium'</span>,
+  <span class="text-[#98c379]">primaryColor</span>: <span class="text-[#e5c07b]">'#a3e635'</span>,
+  <span class="text-[#98c379]">glassmorphism</span>: <span class="text-[#d19a66]">true</span>,
+  <span class="text-[#98c379]">activeWidgets</span>: [
+    <span class="text-[#e5c07b]">'social-share'</span>, 
+    <span class="text-[#e5c07b]">'exit-intent'</span>
+  ],
+  <span class="text-[#61afef]">onInit</span>: () <span class="text-[#c678dd]">=></span> {
+    <span class="text-[#e06c75]">WidgetEngine</span>.<span class="text-[#56b6c2]">mount</span>();
+  }
+};</pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SECTION: OFERTA FINAL E CTA DO WHATSAPP -->
+    <section class="bg-zinc-950 border-t border-zinc-900 py-16 md:py-24 px-4 md:px-6 relative">
+        <!-- Glow Bottom -->
+        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-lime-500/5 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="bg-gradient-to-b from-zinc-900 to-zinc-950/80 border border-lime-500/20 max-w-3xl mx-auto p-8 md:p-16 rounded-[2.5rem] text-center relative overflow-hidden shadow-[0_0_80px_rgba(163,230,53,0.07)] backdrop-blur-xl">
+            <!-- Top Light Line -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[2px] bg-gradient-to-r from-transparent via-lime-500 to-transparent opacity-60"></div>
+            
+            <p class="text-zinc-500 line-through text-xl md:text-2xl font-semibold mb-2">De R$ 497,00</p>
+            <div class="text-5xl sm:text-7xl md:text-8xl font-black text-white mb-4 tracking-tighter drop-shadow-lg">R$ 57,98</div>
+            
+            <p class="text-lg md:text-xl text-zinc-400 mb-12 max-w-xl mx-auto leading-relaxed">
+                Acesso vitalício a todos os 25 widgets da vitrine. Pagamento único, sem enrolação.
+            </p>
+            
+            <a href="#" 
+               class="bg-lime-400 hover:bg-lime-300 text-zinc-950 font-black text-lg md:text-2xl px-8 py-5 md:px-12 md:py-6 rounded-2xl transition-all duration-300 animate-pulse-glow inline-flex items-center justify-center gap-4 w-full md:w-auto shadow-xl">
+                GARANTIR MEU ACESSO AGORA
+            </a>
+
+            <!-- Selo de Garantia -->
+            <div class="mt-8 max-w-lg mx-auto bg-zinc-900/80 border border-lime-400/20 rounded-2xl p-5 flex flex-col md:flex-row items-center gap-5 text-center md:text-left shadow-lg">
+                <div class="bg-lime-400/10 p-3 rounded-full shrink-0 flex items-center justify-center border border-lime-400/20 mx-auto md:mx-0">
+                    <svg class="w-8 h-8 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        <polyline points="9 12 11 14 15 10"></polyline>
+                    </svg>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-lg mb-1 tracking-tight">Risco Zero: Garantia de 7 Dias</h4>
+                    <p class="text-zinc-400 text-sm font-medium leading-relaxed">Se você não gostar dos widgets, nós devolvemos 100% do seu dinheiro. Sem burocracia e sem perguntas.</p>
+                </div>
+            </div>
+            
+            <div class="mt-10 pt-8 border-t border-zinc-800/50 flex flex-col md:flex-row items-center justify-center gap-6">
+                <p class="text-sm text-zinc-400 font-medium flex items-center gap-2">
+                    <svg class="w-5 h-5 text-lime-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                    Pagamento 100% Seguro
+                </p>
+                <p class="text-sm text-zinc-400 font-medium flex items-center gap-2">
+                    <svg class="w-5 h-5 text-lime-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4c0-1.1.9-2 2-2h8a2 2 0 0 1 2 2v5Z"></path><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"></path></svg>
+                    Suporte Direto
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SECTION: TESTE NA PRÁTICA -->
+    <section class="py-16 md:py-24 px-4 md:px-6 bg-zinc-950 relative border-t border-zinc-900">
+        <!-- Background Grid Pattern for texture -->
+        <div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.015)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.015)_1px,transparent_1px)] bg-[size:48px_48px] pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="text-center mb-12 md:mb-20">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6 tracking-tight">Ainda em dúvida? <span class="text-lime-400">Veja na prática.</span></h2>
+                <p class="text-zinc-400 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+                    Selecionamos 4 dos 25 widgets do pacote para você testar agora mesmo. Sinta a velocidade, a fluidez das animações e imagine o impacto imediato nas suas taxas de conversão.
+                </p>
+            </div>
+            
+            <!-- Widget 1: Antes e Depois -->
+            <div class="flex flex-col lg:flex-row items-center gap-8 md:gap-12 mb-16 md:mb-24 bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 md:p-12 hover:border-lime-500/30 transition-colors shadow-2xl">
+                <div class="flex-1 lg:pr-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-lime-400/10 text-lime-400 text-sm font-bold mb-6 border border-lime-400/20 shadow-inner">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path d="m2 12 5.25 5 2.625-3M22 12l-5.25 5-2.625-3M12 12l5.25-5L14.625 4"></path></svg>
+                        EFEITO UAU
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-4">Antes e Depois Fluido</h3>
+                    <p class="text-zinc-400 text-lg leading-relaxed mb-6">
+                        Prove o valor do seu produto ou serviço instantaneamente. Sem imagens pesadas carregando lado a lado. Com um simples arrasto, seu cliente vê a transformação que você oferece.
+                    </p>
+                    <ul class="space-y-4 text-zinc-300 font-medium">
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Zero delay no arrasto (Touch-friendly no celular)</li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Rótulos elegantes em Glassmorphism</li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Pode arrastar a imagem ao lado, é real!</li>
+                    </ul>
+                </div>
+                <div class="flex-1 w-full relative">
+                    <div class="absolute -inset-4 bg-lime-500/10 blur-3xl rounded-full z-0 pointer-events-none"></div>
+                    <div id="showcase-antes-depois" class="relative z-10 rounded-2xl shadow-2xl border border-zinc-800/80 overflow-hidden"></div>
+                </div>
+            </div>
+            
+            <!-- Widget 2: Calculadora -->
+            <div class="flex flex-col lg:flex-row-reverse items-center gap-8 md:gap-12 mb-12 md:mb-16 bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 md:p-12 hover:border-lime-500/30 transition-colors shadow-2xl">
+                <div class="flex-1 lg:pl-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-lime-400/10 text-lime-400 text-sm font-bold mb-6 border border-lime-400/20 shadow-inner">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"></rect><line x1="8" x2="16" y1="6" y2="6"></line><line x1="16" x2="16" y1="14" y2="14"></line><line x1="8" x2="8" y1="10" y2="10"></line><line x1="12" x2="12" y1="10" y2="10"></line><line x1="16" x2="16" y1="10" y2="10"></line></svg>
+                        RETENÇÃO ABSOLUTA
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-4">Calculadora de Engajamento</h3>
+                    <p class="text-zinc-400 text-lg leading-relaxed mb-6">
+                        Transforme visitantes passivos em leads altamente aquecidos. Uma calculadora interativa prova matematicamente o Retorno sobre o Investimento do seu produto. Brinque com os números ao lado!
+                    </p>
+                    <ul class="space-y-4 text-zinc-300 font-medium">
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Design Neumórfico Dark de luxo</li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Animação hipnótica e cálculos ultra rápidos</li>
+                        <li class="flex items-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Aumenta o tempo do usuário na página em até 40%</li>
+                    </ul>
+                </div>
+                <div class="flex-1 w-full relative">
+                    <div id="showcase-calculadora" class="relative z-10 w-full shadow-2xl"></div>
+                </div>
+            </div>
+            
+            <!-- Widget 3: Apresentação de Logótipos -->
+            <div class="flex flex-col gap-8 md:gap-12 mb-12 md:mb-16 bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 md:p-12 hover:border-lime-500/30 transition-colors shadow-2xl text-center items-center">
+                <div class="w-full flex flex-col items-center">
+                    <div class="inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-full bg-lime-400/10 text-lime-400 text-sm font-bold mb-6 border border-lime-400/20 shadow-inner">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                        AUTORIDADE INSTANTÂNEA
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-4">Logótipos em Rolagem Infinita</h3>
+                    <p class="text-zinc-400 text-lg leading-relaxed mb-6 max-w-3xl">
+                        Gere confiança e credibilidade absolutas mostrando quem confia em você. Um slider infinito e hipnótico que funciona 100% no automático, sem pesar na sua página.
+                    </p>
+                    <ul class="flex flex-col sm:flex-row flex-wrap justify-center gap-x-8 gap-y-4 text-zinc-300 font-medium">
+                        <li class="flex items-center justify-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Efeito CSS Marquee nativo super leve</li>
+                        <li class="flex items-center justify-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Filtro Grayscale automático com hover colorido</li>
+                        <li class="flex items-center justify-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Pausa suave ao passar o mouse</li>
+                    </ul>
+                </div>
+                <div class="w-full relative mt-4">
+                    <div id="showcase-logos" class="relative z-10 w-full shadow-2xl"></div>
+                </div>
+            </div>
+
+            <!-- Widget 4: Slider Premium -->
+            <div class="flex flex-col gap-8 md:gap-12 mb-12 md:mb-16 bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 md:p-12 hover:border-lime-500/30 transition-colors shadow-2xl text-center items-center">
+                <div class="w-full flex flex-col items-center">
+                    <div class="inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-full bg-lime-400/10 text-lime-400 text-sm font-bold mb-6 border border-lime-400/20 shadow-inner">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                        APRESENTAÇÃO DE LUXO
+                    </div>
+                    <h3 class="text-3xl font-bold text-white mb-4">Slider Deslizante Premium</h3>
+                    <p class="text-zinc-400 text-lg leading-relaxed mb-6 max-w-3xl">
+                        Apresente seus produtos e ofertas com a fluidez de uma loja da Apple. Sem recarregar a página, sem lentidão. Imagens flutuantes e animações de texto independentes.
+                    </p>
+                    <ul class="flex flex-col sm:flex-row flex-wrap justify-center gap-x-8 gap-y-4 text-zinc-300 font-medium">
+                        <li class="flex items-center justify-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Suporte a gestos touch no celular</li>
+                        <li class="flex items-center justify-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Efeito de flutuação nas imagens</li>
+                        <li class="flex items-center justify-center gap-3"><svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg> Autoplay inteligente e adaptativo</li>
+                    </ul>
+                </div>
+                <div class="w-full relative mt-4">
+                    <div id="showcase-slider" class="relative z-10 w-full shadow-2xl"></div>
+                </div>
+            </div>
+
+            <!-- Comparativo Section -->
+            <div class="mt-20 md:mt-32 mb-12 md:mb-20 relative">
+                <!-- Background glow -->
+                <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-4xl h-[120%] bg-lime-500/5 blur-[120px] pointer-events-none"></div>
+                
+                <div class="text-center mb-16 relative z-10">
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6 tracking-tight">O Fim das Assinaturas Caras</h2>
+                    <p class="text-zinc-400 text-lg md:text-xl mx-auto max-w-3xl leading-relaxed">
+                        Enquanto ferramentas comuns cobram fortunas todos os meses e deixam seu site pesado, nós entregamos performance máxima em código puro por um valor único.
+                    </p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto relative z-10">
+                    <!-- Concorrentes -->
+                    <div class="bg-zinc-900/50 backdrop-blur-md border border-zinc-800 rounded-3xl p-6 md:p-10 flex flex-col">
+                        <div class="mb-8 pb-8 border-b border-zinc-800/80">
+                            <h3 class="text-2xl font-bold text-zinc-300 mb-2">Soluções Padrão</h3>
+                            <p class="text-zinc-500 font-medium">A armadilha das assinaturas</p>
+                        </div>
+                        <ul class="space-y-6 text-zinc-400 font-medium flex-1">
+                            <li class="flex items-start gap-4">
+                                <div class="bg-red-500/10 p-1.5 rounded-full shrink-0 mt-0.5">
+                                    <svg class="w-5 h-5 text-red-500/80" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+                                </div>
+                                <span><strong class="text-zinc-300">Mensalidades abusivas:</strong> Pagamentos recorrentes caros que drenam seu lucro todos os meses</span>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="bg-red-500/10 p-1.5 rounded-full shrink-0 mt-0.5">
+                                    <svg class="w-5 h-5 text-red-500/80" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+                                </div>
+                                <span><strong class="text-zinc-300">Lentidão Extrema:</strong> Bibliotecas pesadas (jQuery, React) que destroem seu ranqueamento e PageSpeed</span>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="bg-red-500/10 p-1.5 rounded-full shrink-0 mt-0.5">
+                                    <svg class="w-5 h-5 text-red-500/80" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+                                </div>
+                                <span><strong class="text-zinc-300">Engessado:</strong> Layouts genéricos com marca d'água de terceiros, difíceis de personalizar</span>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="bg-red-500/10 p-1.5 rounded-full shrink-0 mt-0.5">
+                                    <svg class="w-5 h-5 text-red-500/80" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+                                </div>
+                                <span><strong class="text-zinc-300">Instabilidade:</strong> Dependência de plugins externos que geram conflitos no seu site</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Nosso Produto -->
+                    <div class="bg-zinc-950/90 backdrop-blur-md border-2 border-lime-500/60 rounded-3xl p-6 md:p-10 flex flex-col relative shadow-[0_0_50px_rgba(163,230,53,0.15)] transform lg:-translate-y-4">
+                        <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-lime-400 text-zinc-950 font-black text-[11px] md:text-sm px-6 py-1.5 rounded-full tracking-widest uppercase shadow-lg whitespace-nowrap">
+                            A Escolha Inteligente
+                        </div>
+                        <div class="mb-8 pb-8 border-b border-zinc-800/80 mt-4 md:mt-0">
+                            <h3 class="text-3xl md:text-4xl font-black text-white mb-2 tracking-tight">O Nosso Pack</h3>
+                            <p class="text-lime-400 font-bold text-lg">Liberdade e Alta Conversão</p>
+                        </div>
+                        <ul class="space-y-6 text-zinc-200 font-medium flex-1">
+                            <li class="flex items-start gap-4">
+                                <div class="bg-lime-400/20 p-1.5 rounded-full shrink-0 mt-0.5 shadow-[0_0_10px_rgba(163,230,53,0.3)]">
+                                    <svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </div>
+                                <span><strong class="text-white">Pagamento Único:</strong> Acesso vitalício por apenas R$ 57,98. Sem taxas ocultas, pegadinhas ou assinaturas</span>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="bg-lime-400/20 p-1.5 rounded-full shrink-0 mt-0.5 shadow-[0_0_10px_rgba(163,230,53,0.3)]">
+                                    <svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </div>
+                                <span><strong class="text-white">Velocidade Extrema:</strong> Código 100% Vanilla JS/HTML puro. Zero dependências, ultra leve que voa no PageSpeed</span>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="bg-lime-400/20 p-1.5 rounded-full shrink-0 mt-0.5 shadow-[0_0_10px_rgba(163,230,53,0.3)]">
+                                    <svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </div>
+                                <span><strong class="text-white">Totalmente Customizável:</strong> Design de luxo com variáveis prontas. Edite cores e estilos facilmente no Bloco de Notas</span>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <div class="bg-lime-400/20 p-1.5 rounded-full shrink-0 mt-0.5 shadow-[0_0_10px_rgba(163,230,53,0.3)]">
+                                    <svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </div>
+                                <span><strong class="text-white">Controle Absoluto:</strong> Os códigos são 100% seus para sempre. Cole no seu construtor e converta no automático</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials Section -->
+            <div class="mt-20 md:mt-32 max-w-5xl mx-auto relative z-10">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">O Que Dizem Nossos Clientes</h2>
+                    <p class="text-zinc-400 text-lg md:text-xl">Veja o resultado de quem já está usando os widgets na prática.</p>
+                </div>
+                
+                <div class="relative max-w-6xl mx-auto px-2 md:px-12">
+                    <!-- Carousel Buttons (Desktop) -->
+                    <button id="testim-prev" class="absolute left-0 top-1/2 -translate-y-1/2 bg-zinc-900 border border-zinc-700 hover:border-lime-500 hover:bg-lime-500 text-zinc-400 hover:text-zinc-950 p-3 rounded-full transition-all z-20 hidden md:flex items-center justify-center shadow-xl">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
+                    </button>
+                    <button id="testim-next" class="absolute right-0 top-1/2 -translate-y-1/2 bg-zinc-900 border border-zinc-700 hover:border-lime-500 hover:bg-lime-500 text-zinc-400 hover:text-zinc-950 p-3 rounded-full transition-all z-20 hidden md:flex items-center justify-center shadow-xl">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+
+                    <!-- Carousel Track -->
+                    <div id="testim-track" class="flex gap-6 overflow-x-auto snap-x snap-mandatory pb-8 pt-4 px-2 md:px-0 scroll-smooth" style="scrollbar-width: none; -ms-overflow-style: none;">
+                        <style>#testim-track::-webkit-scrollbar { display: none; }</style>
+                        
+                        <!-- Card 1 -->
+                        <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 relative min-w-[300px] md:min-w-[380px] snap-start shrink-0">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center shrink-0">
+                                    <span class="text-lime-400 font-bold">M</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-bold text-sm">Marcos Silva</h4>
+                                    <p class="text-xs text-zinc-500">Gestor de Tráfego</p>
+                                </div>
+                            </div>
+                            <div class="bg-[#128C7E]/20 border border-[#128C7E]/30 rounded-2xl rounded-tl-none p-4 pb-7 relative">
+                                <p class="text-zinc-300 text-sm leading-relaxed">Cara, instalei aquele widget de barra de escassez e minhas vendas subiram no mesmo dia! Muito fácil de usar.</p>
+                                <span class="text-[10px] text-[#25D366] absolute bottom-2 right-3 font-medium">14:32</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 relative min-w-[300px] md:min-w-[380px] snap-start shrink-0">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center shrink-0">
+                                    <span class="text-lime-400 font-bold">L</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-bold text-sm">Lucas Oliveira</h4>
+                                    <p class="text-xs text-zinc-500">Dono de E-commerce</p>
+                                </div>
+                            </div>
+                            <div class="bg-[#128C7E]/20 border border-[#128C7E]/30 rounded-2xl rounded-tl-none p-4 pb-7 relative">
+                                <p class="text-zinc-300 text-sm leading-relaxed">Eu não sei programar nada e consegui colocar o pop-up de oferta no ar em 2 minutos. O pack vale cada centavo.</p>
+                                <span class="text-[10px] text-[#25D366] absolute bottom-2 right-3 font-medium">09:15</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 relative min-w-[300px] md:min-w-[380px] snap-start shrink-0">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center shrink-0">
+                                    <span class="text-lime-400 font-bold">P</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-bold text-sm">Paula Mendes</h4>
+                                    <p class="text-xs text-zinc-500">Copywriter</p>
+                                </div>
+                            </div>
+                            <div class="bg-[#128C7E]/20 border border-[#128C7E]/30 rounded-2xl rounded-tl-none p-4 pb-7 relative">
+                                <p class="text-zinc-300 text-sm leading-relaxed">Nossa, os widgets de depoimento ficaram perfeitos na minha landing page. O design é premium mesmo.</p>
+                                <span class="text-[10px] text-[#25D366] absolute bottom-2 right-3 font-medium">18:40</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 relative min-w-[300px] md:min-w-[380px] snap-start shrink-0">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center shrink-0">
+                                    <span class="text-lime-400 font-bold">R</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-bold text-sm">Rafael Costa</h4>
+                                    <p class="text-xs text-zinc-500">Web Designer</p>
+                                </div>
+                            </div>
+                            <div class="bg-[#128C7E]/20 border border-[#128C7E]/30 rounded-2xl rounded-tl-none p-4 pb-7 relative">
+                                <p class="text-zinc-300 text-sm leading-relaxed">Salvou meu projeto! O cliente pediu um timer urgente e resolvi com um Ctrl+C e Ctrl+V. Impressionante.</p>
+                                <span class="text-[10px] text-[#25D366] absolute bottom-2 right-3 font-medium">11:20</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 relative min-w-[300px] md:min-w-[380px] snap-start shrink-0">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center shrink-0">
+                                    <span class="text-lime-400 font-bold">C</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-bold text-sm">Camila Rocha</h4>
+                                    <p class="text-xs text-zinc-500">Afiliada Profissional</p>
+                                </div>
+                            </div>
+                            <div class="bg-[#128C7E]/20 border border-[#128C7E]/30 rounded-2xl rounded-tl-none p-4 pb-7 relative">
+                                <p class="text-zinc-300 text-sm leading-relaxed">Já comprei plugins caros que faziam menos que esse pack. O código é muito limpo e não pesou meu site.</p>
+                                <span class="text-[10px] text-[#25D366] absolute bottom-2 right-3 font-medium">16:05</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 relative min-w-[300px] md:min-w-[380px] snap-start shrink-0">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center shrink-0">
+                                    <span class="text-lime-400 font-bold">T</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-bold text-sm">Thiago Alves</h4>
+                                    <p class="text-xs text-zinc-500">Agência de Lançamentos</p>
+                                </div>
+                            </div>
+                            <div class="bg-[#128C7E]/20 border border-[#128C7E]/30 rounded-2xl rounded-tl-none p-4 pb-7 relative">
+                                <p class="text-zinc-300 text-sm leading-relaxed">Aumentamos a conversão dos checkouts em 15% só usando o widget de notificação de compras recentes. Excelente!</p>
+                                <span class="text-[10px] text-[#25D366] absolute bottom-2 right-3 font-medium">08:50</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 7 -->
+                        <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 relative min-w-[300px] md:min-w-[380px] snap-start shrink-0">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center shrink-0">
+                                    <span class="text-lime-400 font-bold">F</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-bold text-sm">Fernanda Lima</h4>
+                                    <p class="text-xs text-zinc-500">Especialista em SEO</p>
+                                </div>
+                            </div>
+                            <div class="bg-[#128C7E]/20 border border-[#128C7E]/30 rounded-2xl rounded-tl-none p-4 pb-7 relative">
+                                <p class="text-zinc-300 text-sm leading-relaxed">O que mais gostei é que como é HTML/CSS puro, não prejudica a nota do Google PageSpeed. Recomendo demais.</p>
+                                <span class="text-[10px] text-[#25D366] absolute bottom-2 right-3 font-medium">13:10</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 8 -->
+                        <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-[2rem] p-6 relative min-w-[300px] md:min-w-[380px] snap-start shrink-0">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center shrink-0">
+                                    <span class="text-lime-400 font-bold">D</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-bold text-sm">Diego Martins</h4>
+                                    <p class="text-xs text-zinc-500">Produtor Digital</p>
+                                </div>
+                            </div>
+                            <div class="bg-[#128C7E]/20 border border-[#128C7E]/30 rounded-2xl rounded-tl-none p-4 pb-7 relative">
+                                <p class="text-zinc-300 text-sm leading-relaxed">O botão flutuante pro WhatsApp já se pagou 10x só nas primeiras horas de uso na minha VSL.</p>
+                                <span class="text-[10px] text-[#25D366] absolute bottom-2 right-3 font-medium">19:22</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="mt-20 md:mt-32 max-w-4xl mx-auto relative z-10">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">Perguntas Frequentes</h2>
+                    <p class="text-zinc-400 text-lg md:text-xl">Tudo que você precisa saber antes de garantir seu acesso.</p>
+                </div>
+                
+                <div class="space-y-4 text-left">
+                    <!-- FAQ 1 -->
+                    <details class="group bg-zinc-900/50 border border-zinc-800 rounded-2xl overflow-hidden hover:border-lime-500/30 transition-colors cursor-pointer">
+                        <summary class="list-none [&::-webkit-details-marker]:hidden text-xl font-bold text-white p-6 md:p-8 flex items-center justify-between gap-3 select-none outline-none">
+                            <div class="flex items-center gap-3">
+                                <svg class="w-6 h-6 text-lime-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                                Preciso saber programar?
+                            </div>
+                            <svg class="w-5 h-5 text-zinc-500 group-open:rotate-180 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <div class="px-6 md:px-8 pb-6 md:pb-8 ml-9 text-zinc-400 font-medium border-t border-zinc-800/50 pt-4 -mt-4">
+                            Não! É literalmente só copiar o código e colar no seu site. Não requer nenhum conhecimento técnico de programação.
+                        </div>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="group bg-zinc-900/50 border border-zinc-800 rounded-2xl overflow-hidden hover:border-lime-500/30 transition-colors cursor-pointer">
+                        <summary class="list-none [&::-webkit-details-marker]:hidden text-xl font-bold text-white p-6 md:p-8 flex items-center justify-between gap-3 select-none outline-none">
+                            <div class="flex items-center gap-3">
+                                <svg class="w-6 h-6 text-lime-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                                Funciona no WordPress / Shopify / Elementor?
+                            </div>
+                            <svg class="w-5 h-5 text-zinc-500 group-open:rotate-180 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <div class="px-6 md:px-8 pb-6 md:pb-8 ml-9 text-zinc-400 font-medium border-t border-zinc-800/50 pt-4 -mt-4">
+                            Sim! Funciona perfeitamente em qualquer construtor de páginas, plataforma de e-commerce ou sistema que aceite um bloco de HTML personalizado.
+                        </div>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="group bg-zinc-900/50 border border-zinc-800 rounded-2xl overflow-hidden hover:border-lime-500/30 transition-colors cursor-pointer">
+                        <summary class="list-none [&::-webkit-details-marker]:hidden text-xl font-bold text-white p-6 md:p-8 flex items-center justify-between gap-3 select-none outline-none">
+                            <div class="flex items-center gap-3">
+                                <svg class="w-6 h-6 text-lime-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                                Como vou receber o acesso?
+                            </div>
+                            <svg class="w-5 h-5 text-zinc-500 group-open:rotate-180 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <div class="px-6 md:px-8 pb-6 md:pb-8 ml-9 text-zinc-400 font-medium border-t border-zinc-800/50 pt-4 -mt-4">
+                            O acesso é imediato! Assim que a compra for confirmada, você receberá todo o pacote diretamente no seu e-mail de forma automática.
+                        </div>
+                    </details>
+
+                    <!-- FAQ 4 -->
+                    <details class="group bg-zinc-900/50 border border-zinc-800 rounded-2xl overflow-hidden hover:border-lime-500/30 transition-colors cursor-pointer">
+                        <summary class="list-none [&::-webkit-details-marker]:hidden text-xl font-bold text-white p-6 md:p-8 flex items-center justify-between gap-3 select-none outline-none">
+                            <div class="flex items-center gap-3">
+                                <svg class="w-6 h-6 text-lime-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                                Consigo personalizar ou editar?
+                            </div>
+                            <svg class="w-5 h-5 text-zinc-500 group-open:rotate-180 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </summary>
+                        <div class="px-6 md:px-8 pb-6 md:pb-8 ml-9 text-zinc-400 font-medium border-t border-zinc-800/50 pt-4 -mt-4">
+                            Com certeza! Os widgets são totalmente editáveis. O próprio código já contém marcações claras dizendo onde e como você altera cores, textos, links e imagens. Você faz tudo usando apenas o Bloco de Notas (ou qualquer outro editor de texto), de maneira bem simples e visual.
+                        </div>
+                    </details>
+                </div>
+            </div>
+
+            <!-- Final Section CTA -->
+            <div class="text-center mt-20">
+                <p class="text-zinc-400 text-xl font-medium mb-8 max-w-3xl mx-auto">
+                    Gostou da fluidez? Imagine ter <strong class="text-white">25 dessas máquinas de conversão</strong> rodando no seu site ainda hoje. Todos os widgets são <strong class="text-white">totalmente personalizáveis e de fácil edição</strong>, perfeitos para deixar com a cara da sua marca em poucos cliques.
+                </p>
+                <a href="#" 
+                   class="bg-zinc-900 hover:bg-zinc-800 border border-lime-400/50 text-lime-400 font-bold text-lg md:text-xl px-10 py-5 rounded-2xl transition-all duration-300 w-full md:w-auto inline-flex items-center justify-center gap-3 shadow-[0_0_30px_rgba(163,230,53,0.15)] hover:shadow-[0_0_40px_rgba(163,230,53,0.25)] hover:scale-105">
+                    COMPRAR TODOS OS 25 WIDGETS POR R$ 57,98
+                </a>
+                <!-- Selo de Garantia -->
+                <div class="mt-8 max-w-sm mx-auto flex items-center justify-center gap-3 bg-zinc-900/50 backdrop-blur-md border border-lime-400/20 py-2.5 px-4 rounded-full shadow-lg">
+                    <svg class="w-5 h-5 text-lime-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        <polyline points="9 12 11 14 15 10"></polyline>
+                    </svg>
+                    <span class="text-zinc-300 text-sm font-medium">Risco Zero: <strong class="text-white">Garantia de 7 Dias</strong></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCRIPTS DOS WIDGETS DA DEMONSTRAÇÃO -->
+    <script>
+      // ==========================================
+      // WIDGET 1: ANTES E DEPOIS
+      // ==========================================
+      (function () {
+        const config = {
+          seletorContainer: '#showcase-antes-depois',
+          orientacao: 'horizontal', posicaoInicial: 50,
+          imagemAntes: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=80',
+          imagemDepois: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=80',
+          filtroAntes: 'grayscale(100%) contrast(120%) blur(1px)',
+          textoAntes: 'Sem o Script', textoDepois: 'Com o Script',
+          corDestaque: '#a3e635', corFundoLabel: '#09090b', corTextoLabel: '#a3e635',
+          estilo: { raioBorda: '16px', proporcao: '16/10' }
+        };
+
+        function injetarCSS() {
+          if (document.getElementById('wg-ba-styles')) return;
+          const css = `
+            .wg-ba-wrapper { width: 100%; position: relative; overflow: hidden; border-radius: var(--radius); opacity: 0; animation: wg-ba-fade 0.8s forwards; font-family: Inter, sans-serif; }
+            @keyframes wg-ba-fade { to { opacity: 1; } }
+            .wg-ba-container { position: relative; width: 100%; aspect-ratio: var(--aspect); cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: pan-y; background: #18181b; }
+            .wg-ba-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+            .wg-ba-clip-wrapper-before { position: absolute; inset: 0; clip-path: polygon(0 0, var(--pos) 0, var(--pos) 100%, 0 100%); }
+            .wg-ba-clip-wrapper-after { position: absolute; inset: 0; clip-path: polygon(var(--pos) 0, 100% 0, 100% 100%, var(--pos) 100%); }
+            .wg-ba-label { position: absolute; padding: 6px 14px; font-size: 0.85rem; font-weight: 700; border-radius: 6px; pointer-events: none; box-shadow: 0 4px 12px rgba(0,0,0,0.5); }
+            .wg-ba-label-before { bottom: 20px; left: 20px; }
+            .wg-ba-label-after { bottom: 20px; right: 20px; }
+            .wg-ba-divider { position: absolute; background: var(--color-brand); top: 0; bottom: 0; left: var(--pos); width: 4px; transform: translateX(-50%); z-index: 10; display: flex; align-items: center; justify-content: center; }
+            .wg-ba-handle { width: 44px; height: 44px; border-radius: 50%; background: var(--color-brand); color: #09090b; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 16px rgba(0,0,0,0.3); transition: transform 0.2s; flex-shrink: 0;}
+            .wg-ba-container:hover .wg-ba-handle { transform: scale(1.1); }
+            .wg-ba-handle svg { width: 24px; height: 24px; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+          `;
+          const s = document.createElement('style'); s.id = 'wg-ba-styles'; s.textContent = css; document.head.appendChild(s);
+        }
+
+        function construirWidget() {
+          const container = document.querySelector(config.seletorContainer);
+          if (!container) return;
+          const svg = '<svg viewBox="0 0 24 24"><polyline points="10 16 6 12 10 8"></polyline><polyline points="14 8 18 12 14 16"></polyline></svg>';
+          container.innerHTML = `
+            <div class="wg-ba-wrapper" style="--pos: 50%; --color-brand: ${config.corDestaque}; --radius: ${config.estilo.raioBorda}; --aspect: ${config.estilo.proporcao};">
+              <div class="wg-ba-container">
+                <div class="wg-ba-clip-wrapper-after">
+                  <img class="wg-ba-img" src="${config.imagemDepois}" draggable="false">
+                  <div class="wg-ba-label wg-ba-label-after" style="background: ${config.corFundoLabel}; color: ${config.corTextoLabel};">${config.textoDepois}</div>
+                </div>
+                <div class="wg-ba-clip-wrapper-before">
+                  <img class="wg-ba-img" src="${config.imagemAntes}" style="filter: ${config.filtroAntes};" draggable="false">
+                  <div class="wg-ba-label wg-ba-label-before" style="background: ${config.corFundoLabel}; color: ${config.corTextoLabel};">${config.textoAntes}</div>
+                </div>
+                <div class="wg-ba-divider"><div class="wg-ba-handle">${svg}</div></div>
+              </div>
+            </div>`;
+          
+          const inner = container.querySelector('.wg-ba-container');
+          const wrapper = container.querySelector('.wg-ba-wrapper');
+          let isDragging = false;
+          const onDrag = (e) => {
+            if (!isDragging) return;
+            const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+            const rect = inner.getBoundingClientRect();
+            let pos = ((clientX - rect.left) / rect.width) * 100;
+            pos = Math.max(0, Math.min(100, pos));
+            wrapper.style.setProperty('--pos', pos + '%');
+          };
+          const start = (e) => { isDragging = true; onDrag(e); };
+          const stop = () => { isDragging = false; };
+          inner.addEventListener('mousedown', start); window.addEventListener('mousemove', onDrag); window.addEventListener('mouseup', stop);
+          inner.addEventListener('touchstart', start, {passive: true}); window.addEventListener('touchmove', (e)=>{if(isDragging && e.cancelable) e.preventDefault(); onDrag(e);}, {passive: false}); window.addEventListener('touchend', stop);
+        }
+        setTimeout(() => { injetarCSS(); construirWidget(); }, 100);
+      })();
+
+      // ==========================================
+      // WIDGET 2: CALCULADORA PREMIUM
+      // ==========================================
+      (function() {
+        const CONFIG = {
+            containerId: 'showcase-calculadora',
+            colors: { primary: '#a3e635', primaryText: '#09090b', background: '#18181b', text: '#ffffff', textMuted: '#a1a1aa', border: '#27272a', inputBg: '#09090b', sliderTrack: '#27272a', rightPanelBg: '#a3e635' },
+            title: 'Simulador de Resultados',
+            inputs: {
+                salePrice: { id: 'salePrice', label: 'Ticket Médio', default: 97, min: 1, max: 1000, step: 1, prefix: 'R$ ' },
+                unitsSold: { id: 'unitsSold', label: 'Vendas Mês', default: 100, min: 1, max: 1000, step: 1, prefix: '' },
+                costPerUnit: { id: 'costPerUnit', label: 'Custo por Venda', default: 20, min: 1, max: 500, step: 1, prefix: 'R$ ' }
+            }
+        };
+        let state = { salePrice: 97, unitsSold: 100, costPerUnit: 20 };
+        
+        function injectCSS() {
+            if (document.getElementById('wg-calc-styles')) return;
+            const css = `
+                .wg-calc-container { display: flex; flex-direction: column; background: ${CONFIG.colors.background}; border-radius: 20px; overflow: hidden; color: ${CONFIG.colors.text}; border: 1px solid ${CONFIG.colors.border}; font-family: Inter, sans-serif; box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+                @media(min-width: 640px) { .wg-calc-container { flex-direction: row; } }
+                .wg-calc-left { flex: 1.3; padding: 32px; }
+                .wg-calc-right { flex: 1; background: ${CONFIG.colors.rightPanelBg}; color: ${CONFIG.colors.primaryText}; padding: 32px; display: flex; flex-direction: column; justify-content: center; }
+                .wg-calc-title { font-size: 22px; font-weight: 800; margin: 0 0 24px 0; letter-spacing: -0.5px; }
+                .wg-calc-group { margin-bottom: 24px; }
+                .wg-calc-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+                .wg-calc-label { font-size: 14px; font-weight: 600; color: ${CONFIG.colors.textMuted}; }
+                .wg-calc-box { display: flex; align-items: center; background: ${CONFIG.colors.inputBg}; border: 1px solid ${CONFIG.colors.border}; border-radius: 8px; padding: 6px 12px; }
+                .wg-calc-box:focus-within { border-color: ${CONFIG.colors.primary}; box-shadow: 0 0 0 2px rgba(163,230,53,0.2); }
+                .wg-calc-input { background: transparent; border: none; color: ${CONFIG.colors.text}; width: 60px; text-align: right; font-weight: 700; outline: none; font-size: 15px; }
+                .wg-calc-slider { -webkit-appearance: none; width: 100%; height: 6px; border-radius: 3px; background: ${CONFIG.colors.sliderTrack}; outline: none; margin: 0; padding: 0;}
+                .wg-calc-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; border-radius: 50%; background: ${CONFIG.colors.primary}; cursor: pointer; border: 3px solid #18181b; box-shadow: 0 2px 6px rgba(0,0,0,0.3); }
+                .wg-res-item { margin-bottom: 16px; }
+                .wg-res-label { font-size: 13px; font-weight: 700; opacity: 0.8; text-transform: uppercase; margin-bottom: 4px; letter-spacing: 0.5px; }
+                .wg-res-val { font-size: 22px; font-weight: 800; }
+                .wg-res-val.main { font-size: 38px; letter-spacing: -1px; line-height: 1.1; }
+                .wg-divider { height: 1px; background: rgba(0,0,0,0.1); margin: 24px 0; }
+            `;
+            const s = document.createElement('style'); s.id = 'wg-calc-styles'; s.innerHTML = css; document.head.appendChild(s);
+        }
+
+        function render() {
+            const root = document.getElementById(CONFIG.containerId);
+            if (!root) return;
+            const buildInput = (k, cfg) => `
+                <div class="wg-calc-group">
+                    <div class="wg-calc-header">
+                        <div class="wg-calc-label">${cfg.label}</div>
+                        <div class="wg-calc-box"><span style="font-size:13px; opacity:0.7; margin-right:4px;">${cfg.prefix}</span><input type="number" class="wg-calc-input" id="wg-num-${k}" value="${state[k]}" /></div>
+                    </div>
+                    <input type="range" class="wg-calc-slider" id="wg-slider-${k}" min="${cfg.min}" max="${cfg.max}" value="${state[k]}" />
+                </div>`;
+            
+            root.innerHTML = `
+                <div class="wg-calc-container">
+                    <div class="wg-calc-left">
+                        <h3 class="wg-calc-title">${CONFIG.title}</h3>
+                        ${buildInput('salePrice', CONFIG.inputs.salePrice)}
+                        ${buildInput('unitsSold', CONFIG.inputs.unitsSold)}
+                        ${buildInput('costPerUnit', CONFIG.inputs.costPerUnit)}
+                    </div>
+                    <div class="wg-calc-right">
+                        <div class="wg-res-item"><div class="wg-res-label">Faturamento Total</div><div class="wg-res-val" id="wg-res-rev">--</div></div>
+                        <div class="wg-divider"></div>
+                        <div class="wg-res-item"><div class="wg-res-label">Lucro Líquido Real</div><div class="wg-res-val main" id="wg-res-profit">--</div></div>
+                        <div class="wg-res-item" style="margin-top: 20px;"><div class="wg-res-label">Margem</div><div class="wg-res-val" id="wg-res-margin">--</div></div>
+                    </div>
+                </div>`;
+            
+            const calc = () => {
+                const rev = state.salePrice * state.unitsSold;
+                const cost = state.costPerUnit * state.unitsSold;
+                const prof = rev - cost;
+                const marg = rev > 0 ? (prof / rev) * 100 : 0;
+                document.getElementById('wg-res-rev').innerText = 'R$ ' + rev.toLocaleString('pt-BR');
+                document.getElementById('wg-res-profit').innerText = 'R$ ' + prof.toLocaleString('pt-BR');
+                document.getElementById('wg-res-margin').innerText = marg.toFixed(1) + '%';
+            };
+
+            ['salePrice', 'unitsSold', 'costPerUnit'].forEach(k => {
+                const s = document.getElementById('wg-slider-'+k);
+                const n = document.getElementById('wg-num-'+k);
+                const update = (v) => { 
+                    state[k] = Number(v); s.value = v; n.value = v; 
+                    const pct = ((v - CONFIG.inputs[k].min) / (CONFIG.inputs[k].max - CONFIG.inputs[k].min)) * 100;
+                    s.style.background = `linear-gradient(to right, ${CONFIG.colors.primary} ${pct}%, ${CONFIG.colors.sliderTrack} ${pct}%)`;
+                    calc(); 
+                };
+                s.addEventListener('input', e => update(e.target.value));
+                n.addEventListener('change', e => update(e.target.value));
+                update(state[k]);
+            });
+        }
+        setTimeout(() => { injectCSS(); render(); }, 150);
+      })();
+
+      // ==========================================
+      // WIDGET 3: LOGÓTIPOS (MARQUEE)
+      // ==========================================
+      (function() {
+        const CONFIG_LOGOS = {
+          seletorContainer: '#showcase-logos',
+          tamanhoLogo: 100, espacamento: 40,
+          logos: [
+            { nome: 'Google', url: 'https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg' },
+            { nome: 'Amazon', url: 'https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg' },
+            { nome: 'Netflix', url: 'https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg' },
+            { nome: 'IBM', url: 'https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg' },
+            { nome: 'Microsoft', url: 'https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg' }
+          ]
+        };
+        
+        function injetarCSS() {
+          if (document.getElementById('wg-logos-styles')) return;
+          const css = `
+            .wg-lg-wrapper { width: 100%; border-radius: 24px; overflow: hidden; background: #09090b; padding: 40px 20px; border: 1px solid rgba(255,255,255,0.05); }
+            .wg-lg-marquee { display: flex; overflow: hidden; mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent); }
+            .wg-lg-marquee-track { display: flex; gap: var(--wg-spacing); align-items: center; width: max-content; animation: wgMarqueeH 20s linear infinite; padding: 10px calc(var(--wg-spacing) / 2); }
+            .wg-lg-wrapper:hover .wg-lg-marquee-track { animation-play-state: paused; }
+            @keyframes wgMarqueeH { 100% { transform: translateX(calc(-50% - (var(--wg-spacing) / 2))); } }
+            .wg-lg-item { display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+            .wg-lg-img { max-width: var(--wg-logo-size); max-height: calc(var(--wg-logo-size) * 0.6); object-fit: contain; transition: all 0.4s; filter: grayscale(100%) invert(1) opacity(60%); }
+            .wg-lg-wrapper:hover .wg-lg-item:hover .wg-lg-img { filter: grayscale(0%) invert(0) opacity(100%) contrast(100%); transform: scale(1.1); }
+          `;
+          const s = document.createElement('style'); s.id = 'wg-logos-styles'; s.textContent = css; document.head.appendChild(s);
+        }
+        
+        function construirWidget() {
+          const container = document.querySelector(CONFIG_LOGOS.seletorContainer);
+          if (!container) return;
+          const logosHTML = CONFIG_LOGOS.logos.map(l => `<div class="wg-lg-item"><img class="wg-lg-img" src="${l.url}" alt="${l.nome}" loading="lazy" draggable="false"></div>`).join('');
+          container.innerHTML = `
+            <div class="wg-lg-wrapper" style="--wg-logo-size: ${CONFIG_LOGOS.tamanhoLogo}px; --wg-spacing: ${CONFIG_LOGOS.espacamento}px;">
+              <div class="wg-lg-marquee">
+                <div class="wg-lg-marquee-track">${logosHTML}${logosHTML}</div>
+              </div>
+            </div>`;
+        }
+        setTimeout(() => { injetarCSS(); construirWidget(); }, 200);
+      })();
+
+      // ==========================================
+      // WIDGET 4: SLIDER PREMIUM
+      // ==========================================
+      (function() {
+        const CONFIG_SLIDER = {
+          seletorContainer: '#showcase-slider',
+          slides: [
+            { fundo: '#18181b', corTexto: '#ffffff', tag: 'SNEAKERS', titulo: 'Nike<br>AirMax', descricao: 'Conforto absoluto e design inovador.', textoBotao: 'Comprar', corBotao: '#a3e635', corTextoBotao: '#09090b', imagem: 'https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=800&q=80', blendMode: 'multiply' },
+            { fundo: '#09090b', corTexto: '#ffffff', tag: 'AUDIO', titulo: 'Premium<br>Sound', descricao: 'Cancelamento de ruído ativo e áudio de alta fidelidade.', textoBotao: 'Ver Mais', corBotao: '#3b82f6', corTextoBotao: '#ffffff', imagem: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80', blendMode: 'normal' }
+          ]
+        };
+
+        function injetarCSS() {
+          if (document.getElementById('wg-slider-styles')) return;
+          const css = `
+            .wg-sl-wrapper { width: 100%; position: relative; overflow: hidden; border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.5); font-family: Inter, sans-serif; background: #18181b; }
+            .wg-sl-track { display: flex; width: 100%; height: 350px; transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1); will-change: transform; }
+            .wg-sl-slide { flex: 0 0 100%; width: 100%; height: 100%; display: flex; align-items: center; position: relative; overflow: hidden; }
+            .wg-sl-content { flex: 1; padding: 40px; z-index: 2; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; opacity: 0; transform: translateX(-20px); transition: all 0.6s; }
+            .wg-sl-slide.wg-active .wg-sl-content { opacity: 1; transform: translateX(0); transition-delay: 0.2s; }
+            .wg-sl-tag { font-size: 0.7rem; font-weight: 700; padding: 4px 8px; border: 1px solid currentColor; border-radius: 4px; margin-bottom: 16px; opacity: 0.8; }
+            .wg-sl-title { font-size: 2.2rem; font-weight: 900; margin: 0 0 12px 0; line-height: 1.1; letter-spacing: -1px; }
+            .wg-sl-desc { font-size: 0.9rem; opacity: 0.8; margin: 0 0 24px 0; max-width: 90%; line-height: 1.4; }
+            .wg-sl-btn { padding: 10px 24px; border-radius: 999px; font-weight: 700; font-size: 0.9rem; text-decoration: none; display: inline-block; transition: transform 0.2s; }
+            .wg-sl-btn:hover { transform: translateY(-2px); }
+            .wg-sl-image-wrapper { flex: 1; height: 100%; display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 1; position: relative; }
+            .wg-sl-image-wrapper img { max-width: 100%; max-height: 100%; object-fit: contain; opacity: 0; transform: scale(0.9) rotate(-5deg); transition: all 0.8s; }
+            @keyframes wgFloat { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-10px) rotate(2deg); } }
+            .wg-sl-slide.wg-active .wg-sl-image-wrapper img { opacity: 1; transform: scale(1) rotate(0); animation: wgFloat 4s ease-in-out infinite; animation-delay: 0.8s; }
+            .wg-sl-dots { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; z-index: 10; }
+            .wg-sl-dot { width: 6px; height: 6px; border-radius: 3px; background: #fff; opacity: 0.3; cursor: pointer; transition: all 0.3s; }
+            .wg-sl-dot.wg-active { width: 20px; opacity: 1; }
+            @media(max-width: 640px) { .wg-sl-track { height: 500px; } .wg-sl-slide { flex-direction: column-reverse; text-align: center; } .wg-sl-content { align-items: center; padding: 20px 20px 40px; } .wg-sl-image-wrapper { flex: 0.8; padding-top: 40px;} }
+          `;
+          const s = document.createElement('style'); s.id = 'wg-slider-styles'; s.innerHTML = css; document.head.appendChild(s);
+        }
+
+        function construirDOM() {
+          const container = document.querySelector(CONFIG_SLIDER.seletorContainer);
+          if (!container) return;
+          
+          let htmlSlides = '';
+          let htmlDots = '';
+          CONFIG_SLIDER.slides.forEach((slide, index) => {
+            const styleImg = slide.blendMode === 'multiply' ? 'mix-blend-mode: multiply;' : '';
+            htmlSlides += `
+              <div class="wg-sl-slide ${index===0?'wg-active':''}" style="background: ${slide.fundo}; color: ${slide.corTexto};">
+                <div class="wg-sl-content">
+                  <div class="wg-sl-tag">${slide.tag}</div>
+                  <h2 class="wg-sl-title">${slide.titulo}</h2>
+                  <p class="wg-sl-desc">${slide.descricao}</p>
+                  <a href="${slide.linkBotao}" class="wg-sl-btn" style="background: ${slide.corBotao}; color: ${slide.corTextoBotao};" onclick="event.preventDefault();">${slide.textoBotao}</a>
+                </div>
+                <div class="wg-sl-image-wrapper"><img src="${slide.imagem}" style="${styleImg}" draggable="false"></div>
+              </div>`;
+            htmlDots += `<div class="wg-sl-dot ${index===0?'wg-active':''}" data-index="${index}"></div>`;
+          });
+          
+          container.innerHTML = `
+            <div class="wg-sl-wrapper">
+              <div class="wg-sl-track">${htmlSlides}</div>
+              <div class="wg-sl-dots">${htmlDots}</div>
+            </div>`;
+            
+          let idx = 0;
+          const track = container.querySelector('.wg-sl-track');
+          const slides = container.querySelectorAll('.wg-sl-slide');
+          const dots = container.querySelectorAll('.wg-sl-dot');
+          
+          const irPara = (i) => {
+            idx = i < 0 ? slides.length-1 : i >= slides.length ? 0 : i;
+            track.style.transform = `translateX(-${idx * 100}%)`;
+            slides.forEach(s=>s.classList.remove('wg-active'));
+            dots.forEach(d=>d.classList.remove('wg-active'));
+            slides[idx].classList.add('wg-active');
+            dots[idx].classList.add('wg-active');
+            dots.forEach(d=>d.style.backgroundColor = CONFIG_SLIDER.slides[idx].corTexto);
+          };
+          
+          let timer;
+          const reset = () => { clearInterval(timer); timer = setInterval(()=>irPara(idx+1), 4000); };
+          dots.forEach(d => d.addEventListener('click', e => { irPara(parseInt(e.target.dataset.index)); reset(); }));
+          
+          let startX=0, dragging=false;
+          track.addEventListener('touchstart', e => { startX=e.touches[0].clientX; dragging=true; clearInterval(timer); }, {passive:true});
+          track.addEventListener('touchmove', e => {
+            if(!dragging) return;
+            const diff = startX - e.touches[0].clientX;
+            if(diff>50){ irPara(idx+1); dragging=false; reset(); }
+            else if(diff<-50){ irPara(idx-1); dragging=false; reset(); }
+          }, {passive:true});
+          track.addEventListener('touchend', () => { dragging=false; reset(); });
+          
+          reset();
+        }
+        setTimeout(() => { injetarCSS(); construirDOM(); }, 250);
+      })();
+    </script>
+
+    <script>
+        // Testimonials Carousel Script
+        const testimTrack = document.getElementById("testim-track");
+        const testimPrev = document.getElementById("testim-prev");
+        const testimNext = document.getElementById("testim-next");
+        
+        if (testimTrack && testimPrev && testimNext) {
+            testimPrev.addEventListener("click", () => {
+                testimTrack.scrollBy({ left: -400, behavior: "smooth" });
+            });
+            testimNext.addEventListener("click", () => {
+                testimTrack.scrollBy({ left: 400, behavior: "smooth" });
+            });
+        }
+    </script>
+    <!-- WIDGET 1: VISITANTES SIMULTÂNEOS -->
+    <script>
+      (function() {
+        const CONFIG = {
+          minVisitors: 45, maxVisitors: 120,
+          minIntervalMs: 10000, maxIntervalMs: 25000, maxFluctuation: 3, showDurationMs: 6000
+        };
+        const styles = `
+          #cv-widget-wrapper {
+            position: fixed; bottom: 24px; right: 24px; z-index: 999999;
+            pointer-events: none; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+          }
+          .cv-notification {
+            background-color: #18181b; border-radius: 12px; padding: 12px 16px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.25);
+            border: 1px solid rgba(163, 230, 53, 0.2); display: flex; align-items: center; gap: 12px;
+            color: #fff; pointer-events: auto; opacity: 0; transform: translateY(20px) scale(0.95);
+            transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+          }
+          .cv-notification.cv-show { opacity: 1; transform: translateY(0) scale(1); }
+          .cv-icon-wrapper { position: relative; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+          .cv-status-dot {
+            position: absolute; top: -2px; right: -4px; width: 8px; height: 8px;
+            background-color: #a3e635; border-radius: 50%; border: 2px solid #18181b;
+          }
+          .cv-status-dot::after {
+            content: ''; position: absolute; top: -2px; left: -2px; width: 100%; height: 100%;
+            background-color: #a3e635; border-radius: 50%;
+            animation: cv-pulse 2s infinite cubic-bezier(0.4, 0, 0.6, 1); z-index: -1;
+          }
+          @keyframes cv-pulse { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(3); opacity: 0; } }
+          .cv-text { font-size: 13px; font-weight: 500; margin: 0; line-height: 1.4; color: #a1a1aa; }
+          .cv-text strong { font-weight: 700; color: #fff; }
+          @media (max-width: 640px) {
+            #cv-widget-wrapper { bottom: 100px; right: 20px; left: 20px; display: flex; justify-content: center; }
+            .cv-notification { width: 100%; max-width: 340px; }
+          }
+        `;
+        const styleSheet = document.createElement("style");
+        styleSheet.textContent = styles; document.head.appendChild(styleSheet);
+        let currentVisitors = Math.floor(Math.random() * (CONFIG.maxVisitors - CONFIG.minVisitors + 1)) + CONFIG.minVisitors;
+        const wrapper = document.createElement('div'); wrapper.id = 'cv-widget-wrapper';
+        document.body.appendChild(wrapper);
+        function showNotification() {
+          const change = Math.floor(Math.random() * (CONFIG.maxFluctuation * 2 + 1)) - CONFIG.maxFluctuation;
+          currentVisitors += change;
+          if (currentVisitors < Math.floor(CONFIG.minVisitors * 0.8)) currentVisitors += Math.abs(change) * 2;
+          if (currentVisitors > Math.ceil(CONFIG.maxVisitors * 1.2)) currentVisitors -= Math.abs(change) * 2;
+          if (currentVisitors < 2) currentVisitors = 2;
+          const notif = document.createElement('div'); notif.className = 'cv-notification';
+          const iconWrapper = document.createElement('div'); iconWrapper.className = 'cv-icon-wrapper';
+          iconWrapper.innerHTML = '👁️<div class="cv-status-dot"></div>';
+          const text = document.createElement('p'); text.className = 'cv-text';
+          text.innerHTML = `<strong>${currentVisitors}</strong> pessoas estão visualizando esta oferta agora`;
+          notif.appendChild(iconWrapper); notif.appendChild(text); wrapper.appendChild(notif);
+          void notif.offsetWidth; notif.classList.add('cv-show');
+          setTimeout(() => {
+            notif.classList.remove('cv-show');
+            setTimeout(() => { if (notif.parentNode) { notif.parentNode.removeChild(notif); } }, 500);
+          }, CONFIG.showDurationMs);
+          const nextInterval = Math.floor(Math.random() * (CONFIG.maxIntervalMs - CONFIG.minIntervalMs + 1)) + CONFIG.minIntervalMs;
+          setTimeout(showNotification, nextInterval);
+        }
+        setTimeout(showNotification, 2000);
+      })();
+    </script>
+
+    <!-- WIDGET 2: PROVA SOCIAL E ESCASSEZ -->
+    <script>
+      (function() {
+        const CONFIG = {
+          timerDurationMinutes: 15, notificationIntervalMs: 12000, notificationDurationMs: 5000,
+          colors: { barBackground: '#09090b', barText: '#ffffff', barAccent: '#a3e635', popupBackground: '#18181b', popupTextPrimary: '#ffffff', popupTextSecondary: '#a1a1aa' }
+        };
+        const styles = `
+          body { padding-top: 44px; }
+          #sp-widget-wrapper * { box-sizing: border-box; }
+          #sp-scarcity-bar {
+            position: fixed; top: 0; left: 0; width: 100%; background-color: ${CONFIG.colors.barBackground};
+            color: ${CONFIG.colors.barText}; text-align: center; padding: 12px 20px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            font-size: 15px; font-weight: 500; z-index: 999999; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+            display: flex; justify-content: center; align-items: center; gap: 10px; border-bottom: 1px solid rgba(163, 230, 53, 0.2);
+          }
+          #sp-scarcity-bar .sp-time {
+            color: ${CONFIG.colors.barAccent}; font-weight: 700; font-variant-numeric: tabular-nums;
+            background: rgba(163, 230, 53, 0.15); padding: 4px 8px; border-radius: 6px; letter-spacing: 0.5px;
+          }
+          #sp-notification-container {
+            position: fixed; bottom: 32px; left: 32px; z-index: 999998; display: flex; flex-direction: column; gap: 16px; pointer-events: none;
+          }
+          .sp-notification {
+            background-color: ${CONFIG.colors.popupBackground}; border-radius: 16px; padding: 16px 20px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.25);
+            display: flex; align-items: center; gap: 16px; max-width: 340px; border: 1px solid rgba(163, 230, 53, 0.2);
+            opacity: 0; transform: translateY(30px) scale(0.95); transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+          }
+          .sp-notification.sp-show { opacity: 1; transform: translateY(0) scale(1); }
+          .sp-notification-icon { font-size: 26px; line-height: 1; display: flex; align-items: center; justify-content: center; filter: drop-shadow(0 2px 4px rgba(163, 230, 53, 0.2)); }
+          .sp-notification-content { display: flex; flex-direction: column; gap: 4px; }
+          .sp-notification-title { color: ${CONFIG.colors.popupTextPrimary}; font-size: 14.5px; font-weight: 500; margin: 0; line-height: 1.3; }
+          .sp-notification-title strong { font-weight: 700; color: ${CONFIG.colors.barAccent}; }
+          .sp-notification-desc { color: ${CONFIG.colors.popupTextSecondary}; font-size: 13px; font-weight: 400; margin: 0; line-height: 1.2; }
+          @media (max-width: 640px) {
+            body { padding-top: 60px; }
+            #sp-notification-container { bottom: 20px; left: 20px; right: 20px; align-items: center; }
+            .sp-notification { width: 100%; max-width: 100%; }
+            #sp-scarcity-bar { font-size: 13px; padding: 8px 16px; flex-direction: column; gap: 4px; }
+          }
+        `;
+        const styleSheet = document.createElement("style"); styleSheet.textContent = styles; document.head.appendChild(styleSheet);
+        const wrapper = document.createElement('div'); wrapper.id = 'sp-widget-wrapper'; document.body.appendChild(wrapper);
+        function initScarcityBar() {
+          const bar = document.createElement('div'); bar.id = 'sp-scarcity-bar';
+          const textSpan = document.createElement('span'); textSpan.textContent = '🔥 Oferta especial com desconto encerra em:';
+          const timeSpan = document.createElement('span'); timeSpan.className = 'sp-time'; timeSpan.textContent = '15:00';
+          bar.appendChild(textSpan); bar.appendChild(timeSpan); wrapper.appendChild(bar);
+          const storageKey = 'sp_scarcity_end_time'; const durationMs = CONFIG.timerDurationMinutes * 60 * 1000; let endTime = null;
+          try { endTime = localStorage.getItem(storageKey); } catch (e) {}
+          if (!endTime || Date.now() > parseInt(endTime, 10)) {
+            endTime = Date.now() + durationMs;
+            try { localStorage.setItem(storageKey, endTime.toString()); } catch (e) {}
+          } else { endTime = parseInt(endTime, 10); }
+          setInterval(() => {
+            const now = Date.now(); let distance = endTime - now;
+            if (distance < 0) {
+              endTime = Date.now() + durationMs;
+              try { localStorage.setItem(storageKey, endTime.toString()); } catch (e) {}
+              distance = durationMs;
+            }
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            timeSpan.textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+          }, 1000);
+        }
+        const mockData = {
+          names: ['Marcos', 'Ana', 'João', 'Maria', 'Lucas', 'Fernanda', 'Pedro', 'Juliana', 'Carlos', 'Camila', 'Rafael', 'Sofia', 'Mateus', 'Letícia', 'Gabriel', 'Beatriz'],
+          cities: ['São Paulo', 'Salvador', 'Rio de Janeiro', 'Belo Horizonte', 'Curitiba', 'Fortaleza', 'Brasília', 'Porto Alegre', 'Recife', 'Manaus', 'Goiânia', 'Campinas'],
+          times: ['agora mesmo', 'há 2 minutos', 'há 5 minutos', 'há 10 minutos', 'há 15 minutos', 'há 1 hora']
+        };
+        let recentNames = [];
+        function getRandomItem(array) { return array[Math.floor(Math.random() * array.length)]; }
+        function generateFakePurchase() {
+          let name; let attempts = 0;
+          do { name = getRandomItem(mockData.names); attempts++; } while (recentNames.includes(name) && attempts < 5);
+          recentNames.push(name); if (recentNames.length > 4) recentNames.shift();
+          return { name, city: getRandomItem(mockData.cities), time: getRandomItem(mockData.times) };
+        }
+        function initSocialProof() {
+          const container = document.createElement('div'); container.id = 'sp-notification-container'; wrapper.appendChild(container);
+          function showNotification() {
+            const data = generateFakePurchase();
+            const notif = document.createElement('div'); notif.className = 'sp-notification';
+            const icon = document.createElement('div'); icon.className = 'sp-notification-icon'; icon.textContent = '✅';
+            const content = document.createElement('div'); content.className = 'sp-notification-content';
+            const title = document.createElement('p'); title.className = 'sp-notification-title';
+            title.innerHTML = `<strong>${data.name}</strong> de ${data.city}`;
+            const desc = document.createElement('p'); desc.className = 'sp-notification-desc';
+            desc.textContent = `Adquiriu o pack ${data.time}`;
+            content.appendChild(title); content.appendChild(desc); notif.appendChild(icon); notif.appendChild(content); container.appendChild(notif);
+            void notif.offsetWidth; notif.classList.add('sp-show');
+            setTimeout(() => {
+              notif.classList.remove('sp-show');
+              setTimeout(() => { if (notif.parentNode) { notif.parentNode.removeChild(notif); } }, 500);
+            }, CONFIG.notificationDurationMs);
+          }
+          setInterval(showNotification, CONFIG.notificationIntervalMs); setTimeout(showNotification, 1000);
+        }
+        initScarcityBar(); initSocialProof();
+      })();
+    </script>
+
+    <!-- WIDGET 3: ESCUDO ANTI-SPY -->
+    <script>
+      (function () {
+        const CONFIG_ESCUDO = {
+          bloquearCliqueDireito: true,
+          bloquearTecladoDev: true,
+          bloquearSelecaoTexto: true,
+          bloquearArrastarImagens: false,
+          exibirAvisoVisual: false,
+        };
+        if (CONFIG_ESCUDO.bloquearSelecaoTexto) {
+          const styleSelection = document.createElement("style");
+          styleSelection.textContent = "body { -webkit-touch-callout: none; -webkit-user-select: none; -khtml-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }";
+          document.head.appendChild(styleSelection);
+          document.addEventListener("selectstart", function (e) { e.preventDefault(); return false; });
+        }
+        if (CONFIG_ESCUDO.bloquearCliqueDireito) {
+          document.addEventListener("contextmenu", function (e) { e.preventDefault(); return false; });
+        }
+        if (CONFIG_ESCUDO.bloquearTecladoDev) {
+          document.addEventListener("keydown", function (e) {
+            if (e.keyCode === 123) { e.preventDefault(); return false; }
+            if (e.ctrlKey || e.metaKey) {
+              const shift = e.shiftKey; const key = String.fromCharCode(e.keyCode).toLowerCase();
+              if (shift && (key === "i" || key === "j" || key === "c")) { e.preventDefault(); return false; }
+              if (key === "u") { e.preventDefault(); return false; }
+            }
+          });
+        }
+      })();
+    </script>
+
+    <!-- WIDGET 4: GEO-PERSONALIZAÇÃO -->
+    <script>
+      (function() {
+        const CONFIG_GEO = {
+          textoFallbackCidade: 'sua região', textoFallbackEstado: 'seu estado',
+          usarCardFlutuante: false,
+        };
+        const STORAGE_KEY = 'geo_ip_data';
+        async function obterLocalizacao() {
+          try { const cached = sessionStorage.getItem(STORAGE_KEY); if (cached) return JSON.parse(cached); } catch (e) {}
+          try {
+            const res = await fetch('https://ipapi.co/json/');
+            if (!res.ok) throw new Error('Falha');
+            const data = await res.json();
+            if (data.city && data.region_code) {
+              const geoData = { cidade: data.city, estado: data.region_code };
+              try { sessionStorage.setItem(STORAGE_KEY, JSON.stringify(geoData)); } catch(e) {}
+              return geoData;
+            }
+            throw new Error('Retorno incompleto');
+          } catch (error) {
+            return { cidade: CONFIG_GEO.textoFallbackCidade, estado: CONFIG_GEO.textoFallbackEstado };
+          }
+        }
+        function atualizarElementosInline(cidade, estado) {
+          document.querySelectorAll('.geo-cidade').forEach(el => el.innerText = cidade);
+          document.querySelectorAll('.geo-estado').forEach(el => el.innerText = estado);
+        }
+        async function init() {
+          const dadosGeo = await obterLocalizacao();
+          atualizarElementosInline(dadosGeo.cidade, dadosGeo.estado);
+        }
+        if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
+      })();
+    </script>
+    </body>
+</html>
